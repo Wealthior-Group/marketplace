@@ -1,6 +1,6 @@
 {
   "$schema": "https://docs.claude.com/schemas/marketplace.json",
-  "name": "marketplace",
+  "name": "wealthior",
   "owner": {
     "name": "Wealthior Labs",
     "url": "https://wealthior-group.ch"

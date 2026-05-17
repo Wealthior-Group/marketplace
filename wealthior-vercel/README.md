@@ -19,7 +19,7 @@ More to follow:
 
 ```bash
 /plugin marketplace add Wealthior-Group/marketplace
-/plugin install wealthior-vercel@marketplace
+/plugin install wealthior-vercel@wealthior
 ```
 
 ## How the deploy checklist triggers

@@ -11,7 +11,7 @@ In any Claude Code session:
 
 ```bash
 /plugin marketplace add Wealthior-Group/marketplace
-/plugin install wealthior-vercel@marketplace
+/plugin install wealthior-vercel@wealthior
 ```
 
 `/plugin list` shows everything installed.
