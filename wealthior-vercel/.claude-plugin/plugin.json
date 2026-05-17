@@ -1,0 +1,16 @@
+{
+  "$schema": "https://docs.claude.com/schemas/plugin.json",
+  "name": "wealthior-vercel",
+  "description": "Wealthior Vercel toolkit — skills, agents and commands for shipping Next.js apps to Vercel with confidence.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Wealthior Labs",
+    "url": "https://wealthior-group.ch"
+  },
+  "homepage": "https://market.wealthior-group.ch/plugins/wealthior-vercel",
+  "repository": "https://github.com/Wealthior-Group/marketplace",
+  "license": "MIT",
+  "keywords": ["vercel", "nextjs", "deploy", "ci", "checklist"],
+  "tags": ["vercel", "nextjs", "deploy", "devops"],
+  "category": "devops"
+}

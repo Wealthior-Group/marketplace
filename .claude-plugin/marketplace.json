@@ -1,0 +1,30 @@
+{
+  "$schema": "https://docs.claude.com/schemas/marketplace.json",
+  "name": "marketplace",
+  "owner": {
+    "name": "Wealthior Labs",
+    "url": "https://wealthior-group.ch"
+  },
+  "metadata": {
+    "description": "The marketplace for Claude Code plugins, skills, agents, commands, hooks and MCP servers. Curated by Wealthior Labs.",
+    "version": "0.1.0",
+    "homepage": "https://market.wealthior-group.ch"
+  },
+  "plugins": [
+    {
+      "name": "wealthior-vercel",
+      "source": "./wealthior-vercel",
+      "description": "Wealthior Vercel toolkit — pre-deploy checklist, env management, and more for shipping Next.js apps to Vercel with confidence.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Wealthior Labs",
+        "url": "https://wealthior-group.ch"
+      },
+      "homepage": "https://market.wealthior-group.ch/plugins/wealthior-vercel",
+      "license": "MIT",
+      "category": "devops",
+      "tags": ["vercel", "nextjs", "deploy", "devops"],
+      "keywords": ["vercel", "nextjs", "deploy", "ci", "checklist"]
+    }
+  ]
+}
