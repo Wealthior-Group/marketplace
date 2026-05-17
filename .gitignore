@@ -5,10 +5,15 @@ desktop.ini
 
 # Editors
 .idea/
-.vscode/
+.vscode/*
+!.vscode/settings.json
 *.swp
+*.swo
 
-# Local
+# Local artifacts
 .cache/
 *.log
 node_modules/
+.turbo/
+.tmp/
+*.local
