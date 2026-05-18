@@ -1,0 +1,16 @@
+{
+  "$schema": "https://docs.claude.com/schemas/plugin.json",
+  "name": "wealthior-frontend",
+  "description": "Wealthior frontend ruleset — anti-AI-slop conventions for React and Next.js. Enforces opinionated choices that move generated code away from the default shadcn / Feather / Lucide aesthetic so projects don't look interchangeable.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Wealthior Labs",
+    "url": "https://wealthior-group.ch"
+  },
+  "homepage": "https://market.wealthior-group.ch/plugins/wealthior-frontend",
+  "repository": "https://github.com/Wealthior-Group/marketplace",
+  "license": "MIT",
+  "keywords": ["icons", "phosphor", "lucide", "anti-slop", "frontend", "react", "nextjs"],
+  "tags": ["react", "nextjs", "icons", "design-system", "anti-slop"],
+  "category": "frontend"
+}

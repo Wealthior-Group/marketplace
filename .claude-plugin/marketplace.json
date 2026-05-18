@@ -25,6 +25,21 @@
       "category": "devops",
       "tags": ["vercel", "nextjs", "deploy", "devops"],
       "keywords": ["vercel", "nextjs", "deploy", "ci", "checklist"]
+    },
+    {
+      "name": "wealthior-frontend",
+      "source": "./wealthior-frontend",
+      "description": "Wealthior frontend ruleset — anti-AI-slop conventions for React and Next.js. Hard-blocks lucide-react in favor of Phosphor Icons, with more opinionated rules to follow.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Wealthior Labs",
+        "url": "https://wealthior-group.ch"
+      },
+      "homepage": "https://market.wealthior-group.ch/plugins/wealthior-frontend",
+      "license": "MIT",
+      "category": "frontend",
+      "tags": ["react", "nextjs", "icons", "design-system", "anti-slop"],
+      "keywords": ["icons", "phosphor", "lucide", "anti-slop", "frontend"]
     }
   ]
 }
