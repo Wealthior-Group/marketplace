@@ -14,7 +14,7 @@
     {
       "name": "wealthior-vercel",
       "source": "./wealthior-vercel",
-      "description": "Wealthior Vercel toolkit — pre-deploy checklist, env management, and more for shipping Next.js apps to Vercel with confidence.",
+      "description": "Wealthior Vercel toolkit: pre-deploy checklist, env management, and more for shipping Next.js apps to Vercel with confidence.",
       "version": "0.1.0",
       "author": {
         "name": "Wealthior Labs",
@@ -29,7 +29,7 @@
     {
       "name": "wealthior-frontend",
       "source": "./wealthior-frontend",
-      "description": "Wealthior frontend ruleset — anti-AI-slop conventions for React and Next.js. Includes the no-lucide-react-icons skill and the anti-slop-reviewer subagent that audits the visual layer (icons, colors, typography, radius, shadows, motion) against a 10-point rubric.",
+      "description": "Wealthior frontend ruleset: anti-AI-slop conventions for React and Next.js. Includes the no-lucide-react-icons skill and the anti-slop-reviewer subagent that audits the visual layer (icons, colors, typography, radius, shadows, motion) against a 10-point rubric.",
       "version": "0.2.0",
       "author": {
         "name": "Wealthior Labs",
