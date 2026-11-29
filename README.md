@@ -1,4 +1,4 @@
-# Wealthior Marketplace — public Claude Code plugins
+# Wealthior Marketplace: public Claude Code plugins
 
 The public catalog of Claude Code plugins, skills, agents, commands, hooks and MCP servers
 curated by **Wealthior Labs**.
@@ -30,7 +30,7 @@ In any Claude Code session:
 
 Currently published:
 
-- **`wealthior-vercel`** — Vercel toolkit. Skill: `vercel-deploy-checklist`.
+- **`wealthior-vercel`**: Vercel toolkit. Skill: `vercel-deploy-checklist`.
 
 ## Submitting a plugin
 
@@ -46,7 +46,7 @@ Full guide: [market.wealthior-group.ch/docs/guide](https://market.wealthior-grou
 
 ## License
 
-MIT — each plugin keeps its own license file. See individual plugin folders.
+MIT. Each plugin keeps its own license file. See individual plugin folders.
 
 ---
 

@@ -1,11 +1,11 @@
 # wealthior-vercel
 
-Wealthior Labs' Vercel toolkit — skills, agents and commands for shipping Next.js apps to Vercel
+Wealthior Labs' Vercel toolkit: skills, agents and commands for shipping Next.js apps to Vercel
 with confidence.
 
 ## What's inside (v0.1.0)
 
-- **Skill — `vercel-deploy-checklist`** — 12-point pre-deploy audit. Triggers automatically when
+- **Skill `vercel-deploy-checklist`**: 12-point pre-deploy audit. Triggers automatically when
   you're about to ship to production. Covers env vars, build output, SEO assets, security
   headers, runtime config, analytics, image/font optimization, redirects, rollback plan.
 
@@ -36,4 +36,4 @@ You can also force-trigger by mentioning it explicitly: *"run the vercel deploy 
 
 ## License
 
-MIT — fork and adapt for your team.
+MIT. Fork and adapt for your team.
